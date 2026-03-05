@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlassMorphism</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <form onsubmit="showMessage();return false;">
+        <p id="message" style="color:rgb(5, 178, 5);
+        font-weight: bold;text-align: center;opacity: 0.7;font-size: 14px;margin-top: 10px;margin-bottom: 10px;"></p>
+        <h1>LOGIN</h1>
+        <label for="name">Username:</label>
+        <input type="text" id="name" required>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" required>
+        <button type="submit" onclick="return confirm('Are You Sure to Submit?')">Login</button>
+        <a href="#">Forget Password?</a>
+    </form>
+    <script>
+        function showMessage(){
+            document.getElementById("message").innerHTML = "Your Data is Successfully Submited"
+        }
+    </script>
+</body>
+
+</html>
